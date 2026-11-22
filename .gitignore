@@ -1,0 +1,22 @@
+# 只追蹤經審閱的公開檔案。新增公開資源時，逐項加入清單。
+*
+!/.gitignore
+!/README.md
+!/AGENTS.md
+!/WORKFLOW.md
+!/LICENSE
+!/templates/
+!/demo/
+!/demo/check_format.py
+!/demo/decisions.md
+!/demo/draft.md
+!/demo/first-pass.md
+!/demo/formatted.html
+!/demo/outline.md
+!/demo/resumed.md
+!/demo/review.md
+!/demo/revised.md
+!/demo/template.html
+!/templates/decision.md
+!/templates/outline.md
+!/templates/review.md
