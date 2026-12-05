@@ -1,57 +1,61 @@
+English | [繁體中文](README.zh-TW.md)
+
 # paper-workflow
 
-讓 AI 協助論文寫作與審查，同時保留作者對研究論點、設計理由與貢獻定位的決定權。
+Let AI help with writing and reviewing a thesis or paper, while the author keeps the final say on research claims, design rationale and how the contribution is framed.
 
 An academic writing and review workflow that preserves the author's intent, with reusable templates and decision records.
 
-適合正在寫畢業論文或研討會論文、希望逐輪與 AI 合作的作者。例如，原稿寫「可能縮短等待時間」時，AI 可以刪冗詞；若想改成「已縮短」或刪去這個推論，就要列出理由，等作者決定。已經釐清的理由會跟著稿件保存，下一輪修稿可以直接接續。
+It is meant for authors writing a graduation thesis or conference paper who want to work with AI round by round. For example, if the draft says "may shorten waiting time", the AI can remove filler words; but changing it to "shortened", or deleting the inference altogether, requires the AI to state its reasons and wait for the author's decision. Rationale that has been clarified is saved alongside the manuscript, so the next revision round can pick up where the last one ended.
 
-## 快速開始
+The workflow files, templates and demo manuscript are written in Traditional Chinese.
 
-用能讀取專案檔案的 AI 編輯工具開啟本目錄。支援專案指引的工具可從 [AGENTS.md](AGENTS.md) 進入；其他工具請在提示中明確指定先讀 [WORKFLOW.md](WORKFLOW.md)。閱讀、討論和 Markdown 修稿無須安裝套件。執行文末的格式示範需要 Python 3。
+## Quick start
 
-1. **試一次審稿。** 在專案對話貼上下列提示。這項練習使用虛構資料，可直接從既有檔案開始。
+Open this directory in an AI editing tool that can read project files. Tools that support project instructions can start from [AGENTS.md](AGENTS.md); for other tools, tell them explicitly in your prompt to read [WORKFLOW.md](WORKFLOW.md) first. Reading, discussion and Markdown revisions need no packages. The formatting demo at the end needs Python 3.
 
-   > 啟動論文 Workflow。請先讀 WORKFLOW.md，用 demo/draft.md 練習審稿。已知兩種寫入方式各完成十筆，沒有計時。請在對話中給我一版只改用字的潤稿，另列證據疑問。這次只練內容，格式待驗證。
+1. **Try one review.** Paste the prompt below into a project chat. This exercise uses fictional data and can start straight from the existing files.
 
-2. **模擬作者回覆。** 閱讀第一次的修改與意見，再貼下面這段。對照[修訂稿](demo/revised.md)，看「設計理由」與「已量測的結果」是否分得清楚。
+   > Start the paper workflow. Read WORKFLOW.md first, then practice reviewing with demo/draft.md. It is known that each of the two write methods completed ten records, with no timing. In the chat, give me a polished version that changes wording only, and list evidence questions separately. This round is content only; formatting is still to be verified.
 
-   > 我確認採用批次寫入的理由是減少開檔次數。縮短等待時間是研究目標，尚未量測，請保留「可能」。請依此修訂，並在對話中列出本輪應保存的決定。
+2. **Simulate the author's reply.** Read the first round of edits and comments, then paste the text below. Compare with the [revised draft](demo/revised.md) and check whether "design rationale" and "measured results" are clearly separated.
 
-3. **用在自己的稿件。** 指定稿件版本、修改範圍、研究主張、證據位置，以及學校／系所／學位／學年，或會議／年度／投稿軌別。已有官方模板時一併提供。真實稿件可放在個人工作目錄，讓工具讀取該目錄；每篇稿件的 decisions.md 跟稿件放在一起。下次可說「接續上一版，只縮短方法段，先讀同篇 decisions.md」。
+   > I confirm the reason for using batch writes is to reduce the number of file opens. Shortening the waiting time is a research goal and has not been measured, so please keep "may". Revise accordingly, and list in the chat the decisions from this round that should be saved.
 
-## 寫作與審查規則
+3. **Use it on your own manuscript.** Specify the manuscript version, scope of changes, research claims, where the evidence is, and either your school / department / degree / academic year or the conference / year / submission track. Provide the official template if you have one. Real manuscripts can live in your own working directory for the tool to read; each manuscript's decisions.md sits next to it. Next time you can say: "Continue from the last version, only shorten the methods section, and read this paper's decisions.md first."
 
-- **先套正式模板。** 從目標學校或當屆會議的作者指南取得適用版本，核對投稿階段、匿名要求、樣式、圖表及引用。遇到版本不明或規定衝突時記下疑點；取得模板並檢查輸出之前，格式標為待驗證。
-- **先整理論述，再擴寫。** 從實際問題、先前嘗試及其限制引出研究目標，再說明方法與理由、驗證與結果，最後交代意義、貢獻與限制。用[大綱範本](templates/outline.md)逐節對照問題、主要訊息、證據與銜接。
-- **作者決定實質修改。** 文法、標點和冗詞可直接修。凡涉及立場、因果、強度、範圍、結果解釋、貢獻定位或核心證據的取捨，一律先保留原句、提出建議，經作者確認後才套用。削弱主張也適用。作者說明理由後，依其觀點完善正文，並用[決策範本](templates/decision.md)保存決定。
-- **用字清楚，證據可追查。** 首次出現的術語說明其作用，保留條件與不確定性。區分觀察、假設、設計判斷與量測結果。依[審查範本](templates/review.md)列出位置、問題、依據、建議及是否需要作者決定，並分成必須修正、待確認與可選改善。
+## Writing and review rules
 
-## 虛構案例如何接續
+- **Apply the official template first.** Get the applicable version from the target school's or conference's author guidelines, and check submission stage, anonymity requirements, style, figures/tables and citations. When the version is unclear or rules conflict, note the open question; until the template is obtained and the output checked, formatting is marked as unverified.
+- **Organize the argument before expanding.** Lead from the real problem, earlier attempts and their limits to the research goal; then explain the method and rationale, validation and results; and finally significance, contribution and limitations. Use the [outline template](templates/outline.md) to map each section's question, key message, evidence and transitions.
+- **The author decides substantive changes.** Grammar, punctuation and filler words can be fixed directly. Anything touching stance, causality, strength, scope, interpretation of results, contribution framing or choices about core evidence keeps the original sentence, comes with a suggestion, and is applied only after the author confirms. This applies to weakening a claim too. Once the author explains their reasoning, the text is refined from their point of view and the decision is saved with the [decision template](templates/decision.md).
+- **Clear wording, traceable evidence.** Explain what each term does the first time it appears, and keep conditions and uncertainty. Distinguish observations, hypotheses, design judgments and measured results. Following the [review template](templates/review.md), list the location, issue, basis, suggestion and whether an author decision is needed, grouped into must-fix, to-confirm and optional improvements.
 
-| 階段 | 看哪裡 | 可觀察到的改變 |
+## How the fictional example continues
+
+| Stage | Where to look | Observable change |
 |---|---|---|
-| 原稿與大綱 | [原稿](demo/draft.md)、[大綱](demo/outline.md) | 目標是縮短等待時間；完成筆數回答不了時間問題。 |
-| 第一輪 | [潤稿](demo/first-pass.md)、[審查](demo/review.md) | 保留「可能」。審查另問「觀察到」的依據，以及縮短時間究竟是目標還是結果。 |
-| 作者回覆 | [模擬決定](demo/decisions.md)、[修訂稿](demo/revised.md) | 將減少開檔次數寫成採用批次寫入的設計理由，等待時間仍待量測。 |
-| 接續修稿 | [縮短後的設計段](demo/resumed.md) | 文字縮短，仍保留推測語氣、目標與已確認的設計理由。 |
+| Draft and outline | [Draft](demo/draft.md), [outline](demo/outline.md) | The goal is shorter waiting time; record counts cannot answer a timing question. |
+| First round | [Polished draft](demo/first-pass.md), [review](demo/review.md) | "May" is kept. The review also asks what "observed" is based on, and whether shorter time is a goal or a result. |
+| Author reply | [Simulated decisions](demo/decisions.md), [revised draft](demo/revised.md) | Fewer file opens is written as the design rationale for batch writes; waiting time is still to be measured. |
+| Resumed revision | [Shortened design section](demo/resumed.md) | The text is shorter but keeps the tentative tone, the goal and the confirmed design rationale. |
 
-## 可重跑的檢查與適用範圍
+## Re-runnable check and scope
 
-從專案根目錄執行：
+From the project root:
 
 ```sh
 python3 demo/check_format.py
 ```
 
-[檢查腳本](demo/check_format.py)會將修訂稿套入[案例模板](demo/template.html)，重新產生 [formatted.html](demo/formatted.html)，並核對標題、兩節順序、逐段文字、欄位填入，以及 A4、25 mm 頁邊與標題置中的樣式設定。請使用一般 Python 模式，檢查使用的 assert 在最佳化模式下會停用。
+The [check script](demo/check_format.py) fills the revised draft into the [example template](demo/template.html), regenerates [formatted.html](demo/formatted.html), and verifies the title, the order of the two sections, the paragraph text, field filling, and the A4 / 25 mm margin / centered-title style settings. Run it in normal Python mode: the check uses `assert`, which is disabled in optimized mode.
 
-發佈候選已實際重跑上述指令，輸出和隨附 HTML 一致。在測試副本把頁邊改為 12 mm 後，同一檢查會失敗。上表呈現一次虛構稿件的寫作行為；語意、證據充分性與作者決定仍需人工判讀。尚未驗證不同模型、真實稿件、官方 Word／LaTeX 模板或實際列印分頁。
+The release candidate actually re-ran this command, and the output matched the bundled HTML. In a test copy with the margin changed to 12 mm, the same check fails. The table above shows writing behavior on one fictional manuscript; semantics, sufficiency of evidence and author decisions still need human judgment. Different models, real manuscripts, official Word/LaTeX templates and actual printed pagination have not been verified.
 
-## 內容來源
+## Content sources
 
-工作流程與空白範本依作者制定的規則整理，示範文字及 HTML 測試模板為本專案的虛構案例。檢查腳本只匯入 Python 標準函式庫。本版沒有收錄第三方論文、研究資料或官方投稿模板。使用正式稿時請從目標單位的官方指南取得模板，留下來源及適用版本，再依該來源的條款處理重製與散布。
+The workflow and blank templates are organized from rules set by the author; the demo text and HTML test template are this project's fictional example. The check script imports only the Python standard library. This version includes no third-party papers, research data or official submission templates. For a real manuscript, get the template from the target institution's official guidelines, record its source and applicable version, and follow that source's terms for reproduction and distribution.
 
-## 授權
+## License
 
-本專案的工作流程、範本、虛構示範與檢查腳本採用 [MIT License](LICENSE)。
+The workflow, templates, fictional demo and check script are licensed under the [MIT License](LICENSE).
